@@ -319,6 +319,8 @@ class Mihdan_NoExternalLinks {
             'bitly_api_key' => 'R_31d62b0aa55e4c0abe306693624ff73a',
             'linkshrink_api_key' => 'Ssk',
             'shortest_api_key' => '57bfc99a0c2ce713061730b696750659',
+            'yourls_domain' => '',
+            'yourls_signature' => '',
             'logging' => true,
             'log_duration' => 0,
             'remove_all_links' => false,
@@ -383,6 +385,8 @@ class Mihdan_NoExternalLinks {
                 case 'bitly_api_key':
                 case 'linkshrink_api_key':
                 case 'shortest_api_key':
+                case 'yourls_domain':
+                case 'yourls_signature':
                     if ( false !== $option && '' !== $option ) {
                         $options[ $key ] = ( string ) $option;
                     }
@@ -541,13 +545,13 @@ class Mihdan_NoExternalLinks {
         $this->loader->add_action( 'load-toplevel_page_' . $this->get_plugin_name(), $this->admin, 'mask_page_screen_options' );
 
         $this->loader->add_filter( 'set-screen-option', $this->admin, 'log_page_set_screen_options', NULL, 3 );
-        $this->loader->add_action( 'load-external-links_page_' . $this->get_plugin_name() . '-logs', $this->admin, 'log_page_screen_options' );
+        //$this->loader->add_action( 'load-external-links_page_' . $this->get_plugin_name() . '-logs', $this->admin, 'log_page_screen_options' );
 
-//		$hook_name = vsprintf( 'load-%s_page_%s-logs', array(
-//			sanitize_file_name( __( 'External Links', $this->plugin_name ) ),
-//			$this->get_plugin_name()
-//		) ); echo $hook_name;
-//        $this->loader->add_action( $hook_name, $this->admin, 'log_page_screen_options' );
+		$hook_name = vsprintf( 'load-%s_page_%s-logs', array(
+			sanitize_file_name( __( 'External Links', $this->plugin_name ) ),
+			$this->get_plugin_name()
+		) );
+        $this->loader->add_action( $hook_name, $this->admin, 'log_page_screen_options' );
 
         $this->loader->add_action( 'add_meta_boxes', $this->admin, 'add_custom_meta_box' );
         $this->loader->add_action( 'save_post', $this->admin, 'save_custom_meta_box' );

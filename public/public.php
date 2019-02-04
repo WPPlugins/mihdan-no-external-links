@@ -740,6 +740,42 @@ class Mihdan_NoExternalLinks_Public {
                 }
 
                 break;
+	        case 'yourls':
+		        $shortener = 'yourls';
+
+		        $sql = "SELECT mask FROM $table_name WHERE LOWER(url) = LOWER(%s) AND LOWER(short_url) = 'yourls' LIMIT 1";
+		        $result = $wpdb->get_var( $wpdb->prepare( $sql, $url ) );
+
+		        if ( $result ) {
+			        return $result;
+		        }
+
+		        $host = 'https://' . $this->options->yourls_domain . '/yourls-api.php';
+		        $query = array(
+		        	'action' => 'shorturl',
+		        	'format' => 'json',
+		        	'signature' => $this->options->yourls_signature,
+		        	'url' => $long_url,
+		        );
+		        $query = http_build_query( $query );
+
+		        $response = wp_remote_get(
+			        $host . '?'. $query,
+			        array(
+		        	    'timeout' => 2,
+		            )
+		        );
+
+		        $json = wp_remote_retrieve_body( $response );
+
+		        if ( $json ) {
+		        	$json = json_decode( $json );
+			        $short_url = $json->shorturl;
+		        } else {
+			        $short_url = $long_url;
+		        }
+
+		        break;
         }
 
         if ( isset( $short_url ) && isset( $shortener ) ) {
