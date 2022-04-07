@@ -3,8 +3,8 @@ Author: mihdan
 Contributors: mihdan
 Tags: seo, link, links, publisher, post, posts, comments
 Requires at least: 5.0
-Tested up to: 5.8
-Stable tag: 4.7.4
+Tested up to: 5.9
+Stable tag: 4.8.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Convert external links into internal links, site wide or post/page specific. Add NoFollow, Click logging, and more...
@@ -66,6 +66,10 @@ Mihdan: No External Links **does not** make any changes to your database, it jus
 4. [Optional] Configure Mihdan: No External Links settings.
 
 == Changelog ==
+
+= 4.8.0 (07.04.2022) =
+* Added a link to plugin settings on all plugins page
+* Fixed security issues
 
 = 4.7.4 (13.12.2022) =
 * Fixed a bug with SEO hide
