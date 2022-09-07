@@ -3,12 +3,19 @@
  * Public facing specific functionality.
  *
  * @since         4.0.0
- * @package       Mihdan_NoExternalLinks
- * @subpackage    Mihdan_NoExternalLinks/Public
+ * @package       mihdan-no-external-links
+ * @subpackage    mihdan-no-external-links/public
  * @author        mihdan
  */
 
-class Mihdan_NoExternalLinks_Public {
+namespace Mihdan\No_External_Links;
+
+use stdClass;
+
+/**
+ * Class Frontend
+ */
+class Frontend {
 
 	/**
 	 * The ID of this plugin.

@@ -6,12 +6,14 @@
  * so that it is ready for translation.
  *
  * @since         4.0.0
- * @package       Mihdan_NoExternalLinks
- * @subpackage    Mihdan_NoExternalLinks/Includes
+ * @package       mihdan-no-external-links
+ * @subpackage    mihdan-no-external-links/Includes
  * @author        mihdan
  */
 
-class Mihdan_NoExternalLinks_i18n {
+namespace Mihdan\No_External_Links;
+
+class I18n {
 
     /**
      * The ID of this plugin.

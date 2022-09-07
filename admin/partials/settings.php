@@ -3,10 +3,12 @@
  * Markup for Mihdan: No External Links Settings page.
  *
  * @since         4.0.0
- * @package       Mihdan_NoExternalLinks
- * @subpackage    Mihdan_NoExternalLinks/Admin/Partials
+ * @package       mihdan-no-external-links
+ * @subpackage    mihdan-no-external-links/Admin/Partials
  * @author        mihdan
  */
+
+namespace Mihdan\No_External_Links;
 ?>
 
 <div class="wrap">

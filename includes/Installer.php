@@ -5,12 +5,14 @@
  * This class defines all code necessary to run during the plugin's activation.
  *
  * @since         4.2.0
- * @package       Mihdan_NoExternalLinks
- * @subpackage    Mihdan_NoExternalLinks/Includes
+ * @package       mihdan-no-external-links
+ * @subpackage    mihdan-no-external-links/Includes
  * @author        mihdan
  */
 
-class Mihdan_NoExternalLinks_Installer {
+namespace Mihdan\No_External_Links;
+
+class Installer {
 
     /**
      * The ID of this plugin.
@@ -66,7 +68,7 @@ class Mihdan_NoExternalLinks_Installer {
 
         if ( false === $installed_version || version_compare( $installed_version, '4.2.1', '<' ) ) {
 
-            Mihdan_NoExternalLinks_Database::migrate();
+            Database::migrate();
 
             $installed_version = '4.5.1';
             update_option( $this->options_prefix . 'version', $installed_version );

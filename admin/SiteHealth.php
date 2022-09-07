@@ -3,13 +3,13 @@
  * Class that add Site Health tests.
  *
  * @since   4.5.1
- * @package Mihdan_NoExternalLinks
+ * @package mihdan-no-external-links
  * @author  mihdan
  */
 
-namespace Mihdan\No_External_Links;
+namespace Mihdan\No_External_Links\Admin;
 
-class Site_Health {
+class SiteHealth {
 
 	/**
 	 * @var string
