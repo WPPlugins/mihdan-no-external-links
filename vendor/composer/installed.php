@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'mihdan/mihdan-no-external-links',
-        'pretty_version' => '5.0.4.1',
-        'version' => '5.0.4.1',
-        'reference' => '2fff080afef923387d7b222cb49c95f454a1ccd9',
+        'pretty_version' => '5.0.4.2',
+        'version' => '5.0.4.2',
+        'reference' => '6686380fcbc05904080c639a11d14ce41c88f27b',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'mihdan/mihdan-no-external-links' => array(
-            'pretty_version' => '5.0.4.1',
-            'version' => '5.0.4.1',
-            'reference' => '2fff080afef923387d7b222cb49c95f454a1ccd9',
+            'pretty_version' => '5.0.4.2',
+            'version' => '5.0.4.2',
+            'reference' => '6686380fcbc05904080c639a11d14ce41c88f27b',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
